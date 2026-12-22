@@ -22,7 +22,7 @@
     "dev:server": "npm run dev -w @voxtrace/server",
     "dev:client": "npm run dev -w @voxtrace/client",
     "build": "npm run build -w @voxtrace/shared && npm run build -w @voxtrace/server && npm run build -w @voxtrace/client",
-    "typecheck": "npm run typecheck -w @voxtrace/shared && npm run typecheck -w @voxtrace/server && npm run typecheck -w @voxtrace/client",
+    "typecheck": "npm run build -w @voxtrace/shared && npm run typecheck -w @voxtrace/server && npm run typecheck -w @voxtrace/client",
     "test": "vitest run",
     "test:watch": "vitest",
     "start": "node server/dist/index.js"
